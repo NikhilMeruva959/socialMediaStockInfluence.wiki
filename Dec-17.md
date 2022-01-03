@@ -1,2 +1,0 @@
-
-Resolved merge conflicts within both branches. Updated code should contain new header, as well as code that prints in the console tweets. This can be found if you click on "All Companies" and then click on either Tesla or Apple. 
